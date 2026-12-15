@@ -1,0 +1,18 @@
+{
+  "name": "fido",
+  "version": "1.0.0",
+  "description": "Свързва Claude с вашия магазин във FIDO и добавя умението „Нов магазин“.",
+  "author": {
+    "name": "FIDO"
+  },
+  "homepage": "https://github.com/vallecbg/fido-claude-plugin",
+  "userConfig": {
+    "connection_url": {
+      "type": "string",
+      "title": "Адрес за връзка с FIDO",
+      "description": "Личният адрес от FIDO → Дизайн → Свържи с AI. Започва с https:// и завършва с /mcp/fido_…",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

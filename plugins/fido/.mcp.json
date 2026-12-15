@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fido": {
+      "type": "http",
+      "url": "${user_config.connection_url}"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "fido",
+  "owner": {
+    "name": "FIDO"
+  },
+  "metadata": {
+    "description": "Официалният plugin на FIDO за Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "fido",
+      "source": "./plugins/fido",
+      "description": "Свързва Claude с вашия магазин във FIDO и добавя умението „Нов магазин“."
+    }
+  ]
+}
